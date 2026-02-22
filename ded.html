@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <link rel="stylesheet" href="ded.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEKLAG Awesome International School</title>
+</head>
+<body><header>
+</section>
+  <h1>DEKLAG Awesome International School</h1>
+  <p1>Excellence & Service</p1>
+</header>
+  <h2> Our Mission Statement </h2>
+ <p> To Engage Dynamic and God Fearing Leaders, From Divers Background by Creating a year Round Curricolumn, Comprising of Science, Art and Social Science. To Turn Idea Into Reality Using Concrate and Measurable Variables. </p>
+    <h2> Our Vision Statemen</h2>
+    
+  <nav>
+  <a href="#student">Student Admission</a>
+  <a href="#staff">Staff Application</a>
+  <a href="#results">Check / Print Results</a>
+    <a href="#Payment"> Make Payment</a>
+</nav><section id="student">
+  <h2>Student Admission Form</h2>
+  <form>
+    <input type="text" placeholder="Student Full Name" required />    
+    <input type="date"      
+  placeholder="Select Date" required />
+    <input type="text"
+      placeholder="Date of Birth"
+      required />
+    <select required>
+      <option value="">Select
+       State of Origin</option>
+      <option> Abia </option>
+      <option> Adamawa</option>
+      <option> Akwa-Ibom</option>
+      <option> Anambra</option>
+      <option>Bauchi</option>
+      <option> Bayelsa</option>
+      <option> Benue</option>
+      <option> Borno</option>
+      <optio> Cross-River</optio>
+      <option> Delta</option>
+      <option> Ebonyi</option>
+      <option> Edo</option>
+      <option> Ekiti</option>
+      <option> Enugu</option>
+      <option> Gombe</option>
+      <option> Imo</option>
+      <option> Jigawa</option>
+      <option> Kaduna</option> 
+      <option> Katsina</option>
+      <option> Kano</option>
+      <option> Kebbi</option>
+      <option> Kogi</option>
+      <option> Kwara</option>
+      <option> Lagos</option>
+      <option> Nasarawa</option>
+      <option> Niger</option>
+      <option> Ogun</option>
+      <option> Ondo</option>
+      <option> Osun</option>
+      <option> Oyo</option>
+      <option> Plateau</option>
+      <option> Rivers</option>
+      <option> Sokoto</option>
+      <option> Taraba</option>
+      <option> Yobe</option>
+      <option> Zamfara</option>
+    </select>   
+    <select required>
+      <option value="">Select Class</option>
+      <option>Nursery</option>
+      <option>Primary</option>
+      <option>Junior Secondary</option>
+      <option>Senior Secondary</option>
+    </select>
+    <input type="text" placeholder="Parent/Guardian Name" required />
+    <input type="tel" placeholder="Phone Number" required />
+    <textarea placeholder="Home Address"></textarea>
+    <button type="submit">Submit Admission</button>
+  </form>
+  <div class="payment-placeholder">
+  <h3>Payment</h3>
+  <p>Payment should be made through secure and approved payment channels.</p>
+    <select required>
+      <option value="">
+        Paying For</option>
+      <option>Admission form
+        ₦1,000
+      </option>
+      <option>Registration fees
+        ₦5,000
+      </option>
+      <option>School Fees
+        ₦50,000
+      </option>
+      <option> Medicals
+        ₦500
+      </option>
+      <option> Total 
+        ₦56,500
+      </option>
+    </select>
+      <button disabled>Proceed to Payment</button>
+</div>
+</section><section id="staff">
+  <h2>Staff Application Form</h2>
+  <form>
+    <input type="text" placeholder="Full Name" required />
+    <input type="email" placeholder="Email Address" required />
+    <input type="tel" placeholder="Phone Number" required />
+    <select required>
+      <option value="">Position Applying For</option>
+      <option>Teacher</option>
+      <option>Accountant</option>
+      <option>Admin Staff</option>
+      <option>Security</option>
+    </select>
+    <textarea placeholder="Qualifications & Experience"></textarea>
+    <button type="submit">Submit Application</button>
+  </form>
+</section><section id="results">
+  <h2>Check / Print Student Results</h2>
+  <form onsubmit="printResult(); return false;">
+    <input type="text" id="regNo" placeholder="Student Registration Number" required />
+    <select required>
+      <option value="">Select Term</option>
+  <option>First Term</option>
+  <option>Second Term</option>
+   <option>Third Term</option>
+    </select>
+    <button type="submit">View & Print Result</button>
+  </form>
+</section>
+<div class="gallery">
+  <figure>
+    <img src="images/event1.jpg" alt="School Event">
+    <figcaption>Annual School Cultural Day</figcaption>
+  </figure>
+
+  <figure>
+    <img src=alt="Classroom">
+    <figcaption>Interactive learning session</figcaption>
+  </figure>
+</div>
+<footer>
+ <p style="font-style: italic; margin-top: 5px;">We are out to serve with nothing but the best.</p>  
+ <section id="contact">
+ <h3>Contact Us</h3>
+  <p>We’d love to hear from you.</p>
+
+  <ul>   
+  <li><strong>Phone:</strong> (+234) 0803 310 8986, 0806 331 1267, 0803 589 5857 </li>
+     <li><strong>Email:</strong> deklagcom@yahoo.com</li>
+    
+  <li><strong>Address:</strong> No.2 Waziri Street Ungwan Sule Romi, Kaduna-Nigeria</li>
+  </ul>
+     
+<p>&copy;2017 DEKLAG Awesome International School</p>
+</footer><script>
+ function printResult() {
+ alert("Result loaded successfully! Click OK to print.");
+    window.print();
+  }
+  </script>
+</body>
+</html>
+
